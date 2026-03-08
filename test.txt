@@ -1,1 +1,6 @@
+<<<<<<< HEAD
 halo jokowi
+=======
+Halo Git
+hai kids
+>>>>>>> 2c184cf6af5b54d08c9eae36245f2048c7aebc95
